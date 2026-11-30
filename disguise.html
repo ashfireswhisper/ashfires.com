@@ -144,6 +144,47 @@
       line-height: 1.7;
     }
 
+    .evidence-section {
+      margin-top: 4rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid rgba(48, 33, 24, 0.18);
+    }
+
+    .evidence-section > h2 {
+      margin-top: 0;
+    }
+
+    .evidence-intro {
+      max-width: 44rem;
+    }
+
+    .evidence-card {
+      margin-top: 1.75rem;
+      padding: clamp(1.25rem, 4vw, 2rem);
+      border: 1px solid rgba(48, 33, 24, 0.14);
+      background: rgba(255, 248, 240, 0.72);
+      box-shadow: 0 16px 30px rgba(40, 28, 20, 0.08);
+    }
+
+    .evidence-card .evidence-meta {
+      margin-top: 0;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .evidence-card h3 {
+      margin-top: 0.6rem;
+      font-family: var(--serif);
+      font-size: clamp(1.65rem, 4vw, 2.35rem);
+      line-height: 1.1;
+    }
+
+    .evidence-card h3 a {
+      color: var(--text);
+    }
+
     @media (max-width: 860px) {
       .disguise-hero {
         grid-template-columns: 1fr;
@@ -237,6 +278,19 @@
         <p>Don't let your teen be the one whose life was destroyed because a classmate shared fake nude photos of her or him. Talk about this tonight, not after it happens.</p>
         <h2 class="guidance-heading">Set up a family safe word.</h2>
         <p>Don't let someone you love get scammed out of thousands of dollars by a faked kidnapping, or a call for help that sounds exactly like your kid, made believable with a cloned voice. Set up a family safe word now, while it's still a calm conversation.</p>
+
+        <section class="evidence-section" aria-labelledby="evidence-heading">
+          <p class="meta">Go deeper</p>
+          <h2 id="evidence-heading">Evidence and reporting</h2>
+          <p class="evidence-intro">Cases, reporting, and analysis that show how synthetic likeness harms are already reaching real people.</p>
+
+          <article class="evidence-card">
+            <p class="evidence-meta">Riven Vale · Presence Not Prompts · November 30, 2026</p>
+            <h3><a href="https://www.presencenotprompts.com/p/when-your-face-is-no-longer-yours" target="_blank" rel="noopener noreferrer">When Your Face Is No Longer Yours</a></h3>
+            <p>The Jess Asato lawsuit involving Grok exposes the risks of AI deepfakes, nonconsensual synthetic imagery, identity misuse, digital privacy violations, and weak AI accountability.</p>
+          </article>
+        </section>
+
         <p class="disguise-close">If this landed, follow for the next one.</p>
       </article>
     </section>
