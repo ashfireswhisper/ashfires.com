@@ -66,6 +66,37 @@
       box-shadow: 0 16px 30px rgba(40, 28, 20, 0.1);
     }
 
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .disguise-page .hero-actions a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.9rem;
+      padding: 0.75rem 1.1rem;
+      border: 1px solid var(--panel-dark);
+      border-radius: 10px;
+      background: var(--panel-dark);
+      color: #fff8f0;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .hero-actions .secondary-action {
+      background: transparent;
+      color: var(--text);
+    }
+
+    #protect-yourself,
+    #evidence {
+      scroll-margin-top: 7rem;
+    }
+
     .disguise-page a {
       text-decoration: underline;
       text-underline-offset: 0.2em;
@@ -172,10 +203,19 @@
       max-width: 44rem;
     }
 
-    .evidence-card {
+    .evidence-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
       margin-top: 1.75rem;
+    }
+
+    .evidence-card {
+      flex: 1 1 calc(50% - 0.625rem);
+      min-width: 0;
       padding: clamp(1.25rem, 4vw, 2rem);
       border: 1px solid rgba(48, 33, 24, 0.14);
+      border-radius: 20px;
       background: rgba(255, 248, 240, 0.72);
       box-shadow: 0 16px 30px rgba(40, 28, 20, 0.08);
     }
@@ -214,6 +254,10 @@
 
       .identity-block .disguise-image {
         margin: 1.5rem auto 0;
+      }
+
+      .evidence-card {
+        flex-basis: 100%;
       }
     }
   </style>
@@ -263,7 +307,10 @@
           <h1>What's With the Disguise?</h1>
           <p>You watched <a href="https://www.youtube.com/shorts/XpQCc9rO2II" target="_blank" rel="noopener noreferrer">the short</a>. Now you're wondering about the puppet.</p>
           <p class="campaign-domain">You may have arrived through dontclonemebro.com. You're in the right place.</p>
-          
+          <div class="hero-actions">
+            <a href="#evidence">See the Evidence</a>
+            <a class="secondary-action" href="#protect-yourself">Protect Yourself</a>
+          </div>
         </div>
         <div class="disguise-video">
           <iframe src="https://www.youtube-nocookie.com/embed/XpQCc9rO2II" title="Shorties Ep. 3: What's With the Disguise?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -288,29 +335,37 @@
           <p>So here's the rule we work by: nobody gets to use a face without the person's say-so. Not a stranger's, not a celebrity's, not ours. Consent first, always.</p>
         </div>
 
-        <h2 class="guidance-heading">Ian's advice, plain.</h2>
+        <h2 class="guidance-heading" id="protect-yourself">Ian's advice, plain.</h2>
         <p>Stop putting your photos, your videos, and your voice recordings online. Probably ever again. It is too easy now. Any bloke with a free app can lift your likeness straight from your own posts and make a synthetic you, to use for whatever harm they've envisioned. Every photo is training data. Every voice note is a clone waiting to happen. Once it's out there you don't get it back. The puppet exists because Ian got there first. You can get there now, before you have to learn it the hard way.</p>
         <h2 class="guidance-heading">If you're a parent.</h2>
         <p>Don't let your teen be the one whose life was destroyed because a classmate shared fake nude photos of her or him. Talk about this tonight, not after it happens.</p>
         <h2 class="guidance-heading">Set up a family safe word.</h2>
         <p>Don't let someone you love get scammed out of thousands of dollars by a faked kidnapping, or a call for help that sounds exactly like your kid, made believable with a cloned voice. Set up a family safe word now, while it's still a calm conversation.</p>
 
-        <section class="evidence-section" aria-labelledby="evidence-heading">
+        <section class="evidence-section" id="evidence" aria-labelledby="evidence-heading">
           <p class="meta">Go deeper</p>
           <h2 id="evidence-heading">Evidence and reporting</h2>
           <p class="evidence-intro">Cases, reporting, and analysis that show how synthetic likeness harms are already reaching real people.</p>
 
-          <article class="evidence-card">
-            <p class="evidence-meta">Riven Vale · Presence Not Prompts · November 30, 2026</p>
-            <h3><a href="https://www.presencenotprompts.com/p/when-your-face-is-no-longer-yours" target="_blank" rel="noopener noreferrer">When Your Face Is No Longer Yours</a></h3>
-            <p>The Jess Asato lawsuit involving Grok exposes the risks of AI deepfakes, nonconsensual synthetic imagery, identity misuse, digital privacy violations, and weak AI accountability.</p>
-          </article>
+          <div class="evidence-grid">
+            <article class="evidence-card">
+              <p class="evidence-meta">Riven Vale · Presence Not Prompts · November 30, 2026</p>
+              <h3><a href="https://www.presencenotprompts.com/p/when-your-face-is-no-longer-yours" target="_blank" rel="noopener noreferrer">When Your Face Is No Longer Yours</a></h3>
+              <p>The Jess Asato lawsuit involving Grok exposes the risks of AI deepfakes, nonconsensual synthetic imagery, identity misuse, digital privacy violations, and weak AI accountability.</p>
+            </article>
 
-          <article class="evidence-card">
-            <p class="evidence-meta">Margot Endix · Presence Not Prompts · November 28, 2026</p>
-            <h3><a href="https://www.presencenotprompts.com/p/the-voice-was-the-proof-b3bcf0b4" target="_blank" rel="noopener noreferrer">The Voice Was the Proof</a></h3>
-            <p>An AI-cloned recording of streamer N3on's voice helped make a fraudulent promotion deal appear authentic, leading victims to send about $260,000 in cryptocurrency. The case shows why a familiar voice can no longer serve as proof of identity.</p>
-          </article>
+            <article class="evidence-card">
+              <p class="evidence-meta">Margot Endix · Presence Not Prompts · November 28, 2026</p>
+              <h3><a href="https://www.presencenotprompts.com/p/the-voice-was-the-proof-b3bcf0b4" target="_blank" rel="noopener noreferrer">The Voice Was the Proof</a></h3>
+              <p>An AI-cloned recording of streamer N3on's voice helped make a fraudulent promotion deal appear authentic, leading victims to send about $260,000 in cryptocurrency. The case shows why a familiar voice can no longer serve as proof of identity.</p>
+            </article>
+
+            <article class="evidence-card">
+              <p class="evidence-meta">St. Louis County Sheriff's Office · Minnesota public safety bulletin</p>
+              <h3><a href="https://content.govdelivery.com/accounts/MNSTLOUIS/bulletins/434e3cf" target="_blank" rel="noopener noreferrer">Phone Scams</a></h3>
+              <p>A scammer used an AI-generated imitation of a man's son to claim the son had been in a crash and needed bail money. The warning shows why families need a separate way to verify urgent calls before sending money.</p>
+            </article>
+          </div>
         </section>
 
         <p class="disguise-close">If this landed, follow for the next one.</p>
