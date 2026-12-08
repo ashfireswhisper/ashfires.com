@@ -211,6 +211,8 @@
     }
 
     .evidence-card {
+      display: flex;
+      flex-direction: column;
       flex: 1 1 calc(50% - 0.625rem);
       min-width: 0;
       padding: clamp(1.25rem, 4vw, 2rem);
@@ -221,7 +223,8 @@
     }
 
     .evidence-card .evidence-meta {
-      margin-top: 0;
+      margin-top: auto;
+      padding-top: 1.25rem;
       font-size: 0.92rem;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -229,7 +232,7 @@
     }
 
     .evidence-card h3 {
-      margin-top: 0.6rem;
+      margin-top: 0;
       font-family: var(--serif);
       font-size: clamp(1.65rem, 4vw, 2.35rem);
       line-height: 1.1;
@@ -303,10 +306,9 @@
     <section class="disguise-page">
       <div class="disguise-hero">
         <div class="disguise-copy">
-          <p class="meta">Don't Clone Me, Bro · Shorties Ep. 3</p>
-          <h1>What's With the Disguise?</h1>
-          <p>You watched <a href="https://www.youtube.com/shorts/XpQCc9rO2II" target="_blank" rel="noopener noreferrer">the short</a>. Now you're wondering about the puppet.</p>
-          <p class="campaign-domain">You may have arrived through dontclonemebro.com. You're in the right place.</p>
+          <p class="meta">Don't Clone Me, Bro</p>
+          <h1>The disguise is the point.</h1>
+          <p>Ian uses a puppet online because a face and voice should belong to the person they represent. This page explains the choice, the risk, and what you can do before someone copies yours.</p>
           <div class="hero-actions">
             <a href="#evidence">See the Evidence</a>
             <a class="secondary-action" href="#protect-yourself">Protect Yourself</a>
@@ -318,7 +320,7 @@
       </div>
 
       <article class="disguise-content">
-        <p class="meta">The short answer</p>
+        <p class="meta">Behind the disguise</p>
         <h2>The puppet is Ian.</h2>
         <div class="identity-block">
           <div>
@@ -349,21 +351,27 @@
 
           <div class="evidence-grid">
             <article class="evidence-card">
-              <p class="evidence-meta">Riven Vale · Presence Not Prompts · November 30, 2026</p>
-              <h3><a href="https://www.presencenotprompts.com/p/when-your-face-is-no-longer-yours" target="_blank" rel="noopener noreferrer">When Your Face Is No Longer Yours</a></h3>
-              <p>The Jess Asato lawsuit involving Grok exposes the risks of AI deepfakes, nonconsensual synthetic imagery, identity misuse, digital privacy violations, and weak AI accountability.</p>
+              <h3><a href="https://www.youtube.com/watch?v=WWFzUuISL-w" target="_blank" rel="noopener noreferrer">Cincinnati FBI Warns of “Face-Stealer” Scam</a></h3>
+              <p>WLWT reports on an FBI warning about scams that use a person's likeness to create convincing impersonations. The warning reinforces why photos and video shared online can become raw material for identity fraud.</p>
+              <p class="evidence-meta">WLWT · YouTube · December 7, 2026</p>
             </article>
 
             <article class="evidence-card">
-              <p class="evidence-meta">Margot Endix · Presence Not Prompts · November 28, 2026</p>
-              <h3><a href="https://www.presencenotprompts.com/p/the-voice-was-the-proof-b3bcf0b4" target="_blank" rel="noopener noreferrer">The Voice Was the Proof</a></h3>
-              <p>An AI-cloned recording of streamer N3on's voice helped make a fraudulent promotion deal appear authentic, leading victims to send about $260,000 in cryptocurrency. The case shows why a familiar voice can no longer serve as proof of identity.</p>
-            </article>
-
-            <article class="evidence-card">
-              <p class="evidence-meta">St. Louis County Sheriff's Office · Minnesota public safety bulletin</p>
               <h3><a href="https://content.govdelivery.com/accounts/MNSTLOUIS/bulletins/434e3cf" target="_blank" rel="noopener noreferrer">Phone Scams</a></h3>
               <p>A scammer used an AI-generated imitation of a man's son to claim the son had been in a crash and needed bail money. The warning shows why families need a separate way to verify urgent calls before sending money.</p>
+              <p class="evidence-meta">St. Louis County Sheriff's Office · Minnesota public safety bulletin · December 2, 2026</p>
+            </article>
+
+            <article class="evidence-card">
+              <h3><a href="https://www.presencenotprompts.com/p/when-your-face-is-no-longer-yours" target="_blank" rel="noopener noreferrer">When Your Face Is No Longer Yours</a></h3>
+              <p>The Jess Asato lawsuit involving Grok exposes the risks of AI deepfakes, nonconsensual synthetic imagery, identity misuse, digital privacy violations, and weak AI accountability.</p>
+              <p class="evidence-meta">Riven Vale · Presence Not Prompts · November 30, 2026</p>
+            </article>
+
+            <article class="evidence-card">
+              <h3><a href="https://www.presencenotprompts.com/p/the-voice-was-the-proof-b3bcf0b4" target="_blank" rel="noopener noreferrer">The Voice Was the Proof</a></h3>
+              <p>An AI-cloned recording of streamer N3on's voice helped make a fraudulent promotion deal appear authentic, leading victims to send about $260,000 in cryptocurrency. The case shows why a familiar voice can no longer serve as proof of identity.</p>
+              <p class="evidence-meta">Margot Endix · Presence Not Prompts · November 28, 2026</p>
             </article>
           </div>
         </section>
